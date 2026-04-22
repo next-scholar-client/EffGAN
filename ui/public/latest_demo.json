@@ -1,0 +1,9 @@
+{
+  "device": "cpu",
+  "dataset": "ImageFolder(data/ui_dataset)",
+  "total_seconds": 2.791,
+  "ms_per_image": 2.3938,
+  "steps": 2,
+  "dataset_size": 64,
+  "generated_utc": "2026-04-21T10:14:46.885760+00:00"
+}
